@@ -1,6 +1,6 @@
 using System;
 using System.Collections.Generic;
-using StarChart.stdlib.W11;
+using StarChart.Windowing;
 using StarChart.Plugins;
 
 namespace Lantanite

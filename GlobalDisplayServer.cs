@@ -1,4 +1,4 @@
-using StarChart.stdlib.W11;
+using StarChart.Windowing;
 
 namespace Lantanite
 {
